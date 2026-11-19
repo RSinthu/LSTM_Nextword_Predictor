@@ -1,9 +1,13 @@
-tensorflow
-scikit-learn
-nltk
-matplotlib
-pandas
-numpy
-scikeras
-streamlit
-tensorboard
+# Python 3.10-3.13 (TensorFlow 2.20 does not support 3.14 yet)
+
+# Model and app
+tensorflow==2.20.0
+keras==3.11.3
+numpy==2.3.3
+streamlit==1.50.0
+
+# Training notebook (LSTM.ipynb)
+nltk==3.9.1
+scikit-learn==1.7.2
+matplotlib==3.10.6
+ipykernel

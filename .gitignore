@@ -1,4 +1,15 @@
-LSTM_Nextword_Predictor.h5
-tokenizer.pickle
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
 hamlet.txt
-venv
+
+# Local editor / tool settings
+.vscode/
+.idea/
+.streamlit/secrets.toml
